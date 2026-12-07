@@ -3,7 +3,7 @@
 SSE3308 Web Application Development assignment (UPM).
 A secure task manager where **each student can only see and change their own tasks**.
 
-**Live site:** https://task-system-one.vercel.app
+**Live site:** https://students-task-system.vercel.app
 
 > The lecturer's reference guide used Firebase (Auth + Firestore + Cloud Functions).
 > This project uses **Supabase** instead, because Firebase Cloud Functions need the paid
@@ -129,8 +129,8 @@ student-task-system/
 
 ### 2. Get the code and install packages
 ```bash
-git clone https://github.com/NuradibahMohdSaid/SSE3308class.git
-cd SSE3308class/student-task-system
+git clone https://github.com/NuradibahMohdSaid/student-task-system.git
+cd student-task-system
 npm install
 ```
 
@@ -167,7 +167,7 @@ VITE_SUPABASE_PUBLISHABLE_KEY=sb_publishable_xxxxxxxxxxxx
 ```
 Find both values in Supabase → **Project Settings → API Keys**.
 
-> ⚠️ Use the **publishable** key only. **Never** put the secret key (`sb_secret_...`)
+> Use the **publishable** key only. **Never** put the secret key (`sb_secret_...`)
 > in this file, in frontend code, or in Git. `.env.local` is already in `.gitignore`.
 > Variable names **must** start with `VITE_`, or Vite will not load them (blank page).
 
@@ -200,7 +200,7 @@ Supabase → **Authentication → URL Configuration**:
    - **Framework Preset:** Vite (build `npm run build`, output `dist` – the defaults)
    - **Environment Variables:** add `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`
      (the same values as `.env.local`, publishable key only)
-4. Click **Deploy**. You get a URL like `https://task-system-one.vercel.app`.
+4. Click **Deploy**. You get a URL like `https://students-task-system.vercel.app`.
 5. Back in Supabase → **Authentication → URL Configuration**:
    - **Site URL:** your Vercel URL
    - **Redirect URLs:** add `https://<your-app>.vercel.app/**` and keep `http://localhost:5173/**`
