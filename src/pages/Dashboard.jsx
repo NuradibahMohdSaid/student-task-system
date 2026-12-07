@@ -145,7 +145,7 @@ function Icon({ name, size = 18 }) {
 }
 
 // Each folder gets a colour from this list (by its position)
-const FOLDER_COLOURS = ["#7c5cff", "#2f9bff", "#e94f6f", "#f08c00", "#22a06b", "#d6409f"];
+const FOLDER_COLOURS = ["#7c5cff", "#2f9bff", "#a27443", "#e0a100", "#22a06b", "#d6409f"];
 const folderColour = (index) => FOLDER_COLOURS[index % FOLDER_COLOURS.length];
 
 // "25 Nov 2026, 3:04 pm"
@@ -653,7 +653,7 @@ export default function Dashboard({ user }) {
                       <span
                         key={t.id}
                         className={`cal-chip ${dueInfo(t).tone}`}
-                        style={{ "--chip": folderInfo[t.folder_id]?.colour || "#80869a" }}
+                        style={{ "--chip": folderInfo[t.folder_id]?.colour || "#92754d" }}
                       >
                         {t.title}
                       </span>
